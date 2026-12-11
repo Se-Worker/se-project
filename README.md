@@ -21,12 +21,12 @@ Software Engineering Lab Project
 ## Definition of Done
 A task or feature is considered complete when it meets the following requirements:
 
-- [ ] Meets the acceptance criteria in its GitHub Issue.
-- [ ] Code has been reviewed and checked by the developer.
-- [ ] All applicable tests pass.
-- [ ] No passwords, tokens, or personal information are exposed in the code.
-- [ ] README or documentation is updated when necessary.
-- [ ] AI assistance is recorded in AI_LOG.md when used.
+- [Y] Meets the acceptance criteria in its GitHub Issue.
+- [Y] Code has been reviewed and checked by the developer.
+- [Y] All applicable tests pass.
+- [Y] No passwords, tokens, or personal information are exposed in the code.
+- [Y] README or documentation is updated when necessary.
+- [Y] AI assistance is recorded in AI_LOG.md when used.
 
 ## Reflection
 ### 1. Which Agile value from the Manifesto will be hardest for your team, and why?
